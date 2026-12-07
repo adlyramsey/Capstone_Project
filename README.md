@@ -1,5 +1,23 @@
 # Capstone-Project
 Adly Ramsey and Laura Wiese
 
+**Overview**
 
-To use this code, download all the legacy survey image-r.fits files and alter code block ### to a folder that contains these files. 
+This project aims to invesitage how the central surface brightness varies among a population of spiral galaxies. Using imaging data, we measure the background-subtracted brightness porfiles and compare the central disk surface brightness across six galaxies.
+
+**Our Sample**
+
+We are looking at:
+* NGC 262
+
+* NGC 3619
+
+* NGC 5527
+
+* NGC 6143
+
+* UGC 6093
+
+* UGC 12158
+
+All files needed to run the notebook are under the data branch.
