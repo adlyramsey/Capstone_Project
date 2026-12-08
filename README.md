@@ -20,4 +20,4 @@ We are looking at:
 
 * UGC 12158
 
-All files needed to run the notebook are under the data branch.
+All files needed to run the notebook are under the data branch. Download them, put them together in a folder, and adjust the Jupyter notebook to point to the correct directory.
